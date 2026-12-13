@@ -1,6 +1,6 @@
 return {
   {
-    "yetone/avante.nvim",
+    "avante-corp/avante.nvim",
     event = "VeryLazy",
     lazy = false,
     version = false,
